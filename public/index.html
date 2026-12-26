@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; img-src &#x27;self&#x27; data: blob:; font-src &#x27;self&#x27; data:; connect-src &#x27;none&#x27;; media-src &#x27;self&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;; frame-src &#x27;self&#x27;; worker-src &#x27;none&#x27;"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Discover the mountains, valleys and stories of northern Pakistan in this independent adventure-travel website concept.">
+<meta name="theme-color" content="#142a27">
+<title>Fieldnotes North — Journeys beyond the ordinary</title>
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="assets/passu.webp" as="image">
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header" id="top">
+ <a class="brand" href="#top" aria-label="Fieldnotes North home"><svg class="mark" width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M2 33 16 8l7 13 5-8 10 20H2Z" stroke="currentColor" stroke-width="1.7"/><path d="m11 17 5 6 4-3M23 21l5 5 4-3M4 35h32" stroke="currentColor" stroke-width="1.5"/><circle cx="31" cy="8" r="3" fill="currentColor"/></svg><span>FIELDNOTES<span class="brand-north">N O R T H</span></span></a>
+ <nav id="nav" class="nav" aria-label="Main navigation"><a href="#journeys">Journeys</a><a href="#approach">Our approach</a><a href="#journal">Field journal</a><a href="#planner" class="nav-mobile-plan">Plan a journey</a></nav>
+ <div class="nav-actions"><button class="saved-button" id="saved-toggle" aria-label="Show saved journeys" aria-pressed="false"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" aria-hidden="true"><path d="M12 20 4.4 12.6a4.9 4.9 0 0 1 0-7A5 5 0 0 1 12 6.3a5 5 0 0 1 7.6-.7 4.9 4.9 0 0 1 0 7L12 20Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span id="saved-count">0</span></button><a class="nav-cta" href="#planner">Plan your escape <span aria-hidden="true">↗</span></a><button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span></button></div>
+</header>
+
+<main id="main">
+<section class="hero" aria-label="Discover northern Pakistan">
+ <img class="hero-photo" src="assets/passu.webp" alt="Dramatic snow-dusted, rugged peaks of the Passu Cones in northern Pakistan" width="1800" height="1200" fetchpriority="high">
+ <div class="hero-gradient"></div><div class="hero-grid" aria-hidden="true"></div>
+ <div class="hero-content shell">
+  <div class="hero-index"><span class="dash"></span> Pakistan · The northern territories <span class="hero-lat">36°28′N — 74°52′E</span></div>
+  <h1>Go where the<br>earth <em>rises.</em></h1>
+  <p>Beyond the roads you know, a different rhythm of life is waiting. Thoughtfully imagined journeys through the wild heart of northern Pakistan.</p>
+  <a class="button button-accent" href="#journeys">Find your journey <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+ </div>
+ <div class="hero-bottom shell"><a class="scroll-link" href="#journeys"><span class="scroll-circle">↓</span><span>Scroll to explore</span></a><div class="hero-caption"><span class="caption-line"></span><div><span>FIELDNOTES / 001</span><strong>Passu, Gojal Valley</strong><span>Photograph: Musab243 / Wikimedia Commons</span></div></div><div class="hero-count"><strong>01</strong><span>/</span>03 <div class="hero-controls"><button type="button" id="hero-prev" aria-label="Previous hero photograph">←</button><button type="button" id="hero-next" aria-label="Next hero photograph">→</button></div></div></div>
+</section>
+<div class="manifesto-bar"><div class="shell manifesto-inner"><div><span class="dot"></span> SMALL GROUPS, BIG MOMENTS</div><span class="bar-slash">/</span><div>THE KARAKORAM COLLECTION</div><span class="bar-slash">/</span><div>INDEPENDENT TRAVEL CONCEPT · 2026</div></div></div>
+
+<section class="journeys shell section-pad" id="journeys">
+ <div class="section-head reveal"><div><div class="eyebrow"><span>01</span> / JOURNEYS WORTH TAKING</div><h2>Find your own<br><em>kind of north.</em></h2></div><p>Every journey has a different pace. From the sapphire lakes of Hunza to open alpine meadows and centuries-old mountain settlements, find the way you want to explore.</p></div>
+ <div class="finder reveal" aria-label="Trip filters">
+  <div class="filter-intro"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.3"/><path d="m15.7 8.3-2.3 5.1-5.1 2.3 2.3-5.1 5.1-2.3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><div><strong>Find a trip</strong><small>Tailor the adventure</small></div></div>
+  <div class="field"><label for="duration">Duration</label><select id="duration"><option value="all">Any length</option><option value="short">3–5 days</option><option value="medium">6–8 days</option><option value="long">9+ days</option></select></div>
+  <div class="field"><label for="experience">Experience</label><select id="experience"><option value="all">All experiences</option><option value="adventure">Adventure</option><option value="culture">Culture & heritage</option><option value="slow">Slow travel</option></select></div>
+  <div class="field"><label for="budget">Budget / person</label><select id="budget"><option value="all">Any budget</option><option value="50000">Under Rs 50,000</option><option value="80000">Under Rs 80,000</option><option value="120000">Under Rs 120,000</option></select></div>
+  <button class="button button-dark" id="apply-filters" type="button">Find trips <span aria-hidden="true">↗</span></button>
+ </div>
+ <div class="trip-toolbar"><div id="trip-status" role="status" aria-live="polite">Showing 6 journeys</div><div class="toolbar-actions"><button id="only-saved" class="text-button" type="button" aria-pressed="false">Saved trips <span id="saved-inline">(0)</span></button><button id="reset-filters" class="text-button" type="button">Reset filters</button><label class="sort-label" for="sort">Sort: <select id="sort"><option value="featured">Featured</option><option value="price">Price: low to high</option><option value="duration">Duration</option></select></label></div></div>
+ <div class="trip-grid" id="trip-grid"></div>
+ <div id="empty-state" hidden class="empty-state"><span>✳</span><h3>No journeys match these filters.</h3><p>Try a different budget, duration or experience.</p><button class="button button-dark" id="empty-reset">Reset selection</button></div>
+</section>
+
+<section class="approach" id="approach">
+ <div class="approach-img"><img src="assets/hunza.webp" loading="lazy" alt="Historic settlement of Karimabad in Hunza Valley" width="833" height="1250"><span>FIELDNOTES / 004</span></div>
+ <div class="approach-copy"><div class="eyebrow light"><span>02</span> / THE FIELDNOTES PHILOSOPHY</div><h2>Travel deeper.<br><em>Leave lighter.</em></h2><p>We envision travel shaped by attention, not checklists. Time for roadside chai, quiet mornings and the stories behind the landmarks.</p>
+  <div class="values"><div><span>01</span><strong>More human</strong><p>Small-group journeys with time to connect.</p></div><div><span>02</span><strong>Less hurried</strong><p>Space for discovery, rest and reflection.</p></div><div><span>03</span><strong>Better prepared</strong><p>Clear sample itineraries and suitability guidance.</p></div></div>
+  <p class="small-note">A fictional travel brand and interaction design demo. Routes and prices are illustrative, not live offers.</p>
+ </div>
+</section>
+
+<section class="journal shell section-pad" id="journal">
+ <div class="section-head reveal"><div><div class="eyebrow"><span>03</span> / NOTES FROM THE ROAD</div><h2>Postcards<br><em>from the north.</em></h2></div><p>Real landscapes, and reasons to slow down. A visual field journal drawn from open, credited photography.</p></div>
+ <div class="journal-grid">
+  <article class="journal-main reveal"><img src="assets/attabad-panorama.webp" alt="Panoramic autumn view of Attabad Lake" width="1250" height="382" loading="lazy"><div class="journal-card"><span>THE LANDSCAPES / 01</span><h3>Water, stone<br>and silence.</h3><p>Attabad Lake, where vivid water sits between the mountains of Gojal.</p><button class="journal-link" type="button" data-gallery="attabad">Explore the gallery <span aria-hidden="true">↗</span></button></div></article>
+  <article class="journal-side reveal"><img src="assets/passu-road.webp" alt="Road through a valley toward the Passu peaks" width="833" height="1250" loading="lazy"><div class="journal-card"><span>ON THE ROAD / 02</span><h3>Follow the<br>Karakoram.</h3><button class="journal-link" type="button" data-gallery="passu">Explore the gallery <span aria-hidden="true">↗</span></button></div></article>
+ </div>
+</section>
+
+<section class="planner" id="planner"><div class="shell planner-layout">
+ <div class="planner-copy"><div class="eyebrow light"><span>04</span> / MAKE IT YOURS</div><h2>A little closer<br>to <em>the wild.</em></h2><p>Tell us what your ideal escape looks like. Try our interactive itinerary builder and see a sample plan tailored to your choices.</p><div class="planner-annotation"><span>FIELDNOTE:</span> No email address, payment or personal details are requested. Your plan stays in this browser.</div></div>
+ <form class="planner-form" id="planner-form"><div class="form-heading"><h3>Build a sample plan</h3><span>TRIP STUDIO / 01</span></div>
+  <label for="plan-trip">Journey<select id="plan-trip" required><option value="">Select your route</option></select></label>
+  <div class="form-two"><label for="plan-month">Travel month<select id="plan-month" required><option value="">Choose a month</option><option>May</option><option>June</option><option>July</option><option>August</option><option>September</option><option>October</option></select></label><label for="plan-guests">Travelers<select id="plan-guests" required><option value="">Guests</option><option value="1">1 traveler</option><option value="2">2 travelers</option><option value="3">3 travelers</option><option value="4">4 travelers</option><option value="5">5 travelers</option><option value="6">6 travelers</option></select></label></div>
+  <label for="plan-pace">Your preferred pace<select id="plan-pace" required><option value="">Choose your pace</option><option>Easygoing</option><option>Balanced</option><option>Active</option></select></label>
+  <button class="button button-accent" type="submit">Preview my plan <span aria-hidden="true">↗</span></button>
+  <div id="plan-result" role="status" aria-live="polite" hidden><h4>Your sample itinerary</h4><p id="plan-summary"></p><p class="plan-price" id="plan-price"></p><p class="plan-disclaimer">Illustrative estimate only. No reservation, payment or message was sent.</p><button type="button" class="text-button" id="download-plan">Download draft itinerary ↓</button></div>
+ </form>
+</div></section>
+</main>
+
+<footer class="footer shell"><div class="footer-main"><div><a class="brand footer-brand" href="#top"><svg class="mark" width="42" height="42" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M2 33 16 8l7 13 5-8 10 20H2Z" stroke="currentColor" stroke-width="1.7"/><path d="m11 17 5 6 4-3M23 21l5 5 4-3M4 35h32" stroke="currentColor" stroke-width="1.5"/><circle cx="31" cy="8" r="3" fill="currentColor"/></svg><span>FIELDNOTES<span class="brand-north">N O R T H</span></span></a><p>For the curiosity that takes you further.</p></div><nav aria-label="Footer navigation"><a href="#journeys">Journeys</a><a href="#approach">Approach</a><a href="#journal">Journal</a><a href="#planner">Plan a journey</a></nav><div class="footer-note"><span>INDEPENDENT CONCEPT WEBSITE</span><p>Created as a fictional travel experience for Abdul Razzaq’s development portfolio.</p><a class="top-link" href="#top">Back to the beginning ↑</a></div></div><div class="footer-bottom"><span>© 2026 Fieldnotes North · Fictional travel concept</span><details id="credits"><summary>Photography credits &amp; licenses</summary><div class="credits-list" id="credits-list"></div><p>Photos are resized and converted to WebP; displayed crops vary. Photos retain their respective Creative Commons licenses; original works linked above.</p></details></div></footer>
+<dialog id="trip-dialog" class="modal" aria-labelledby="dialog-title"><div class="modal-inner"><button type="button" id="close-dialog" class="modal-close" aria-label="Close details">×</button><div class="modal-photo-wrap"><img id="dialog-photo" src="assets/passu.webp" alt=""><button type="button" class="gallery-btn prev" id="gallery-prev" aria-label="Previous destination photo">←</button><button type="button" class="gallery-btn next" id="gallery-next" aria-label="Next destination photo">→</button><div class="gallery-count" id="gallery-count"></div></div><div class="modal-body"><div class="eyebrow" id="dialog-kicker"></div><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="dialog-meta" id="dialog-meta"></div><div class="itinerary" id="dialog-itinerary"></div><div class="dialog-actions"><button type="button" id="select-trip" class="button button-dark">Plan this journey ↗</button><button type="button" id="save-dialog" class="text-button">Save journey</button></div></div></div></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
